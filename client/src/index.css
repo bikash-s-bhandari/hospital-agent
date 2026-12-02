@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+/* Slightly bigger base font → readable on a projector.
+   Tailwind sizes use rem, so everything scales with this. */
+html {
+  font-size: 17px;
+}
+
+body {
+  @apply bg-slate-100 text-slate-800 antialiased;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', 'Noto Sans Devanagari', sans-serif;
+}
+
+/* Markdown inside chat bubbles (react-markdown outputs plain HTML tags) */
+.markdown p { @apply my-2; }
+.markdown ul { @apply my-2 list-disc pl-6; }
+.markdown ol { @apply my-2 list-decimal pl-6; }
+.markdown li { @apply my-1; }
+.markdown strong { @apply font-semibold; }
+.markdown h1, .markdown h2, .markdown h3 { @apply mt-3 mb-1 font-semibold; }
+.markdown table { @apply my-2 text-sm; }
+.markdown th, .markdown td { @apply border border-slate-300 px-2 py-1; }
+.markdown code { @apply rounded bg-slate-100 px-1 text-sm; }
+.markdown > :first-child { @apply mt-0; }
+.markdown > :last-child { @apply mb-0; }
